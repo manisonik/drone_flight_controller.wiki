@@ -1,6 +1,6 @@
 # Welcome to drone project codename "Etta"
 
 ## Prerequisites:
-    STM32CubeIDE
-    GitExtensions
+* STM32CubeIDE
+* GitExtensions
     
